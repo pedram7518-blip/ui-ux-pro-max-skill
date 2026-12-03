@@ -17,7 +17,7 @@ body.clean{cursor:none}
 #stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;overflow:hidden;background:#241c30;transform:translate(-50%,-50%)}
 #scene{position:absolute;inset:0;width:100%;height:100%}
 #overlay{position:absolute;inset:0;pointer-events:none}
-#stage.frozen *,#stage.frozen *::before,#stage.frozen *::after{animation-play-state:paused!important}
+#stage.frozen *,#stage.frozen *::before,#stage.frozen *::after,#stage.wait *,#stage.wait *::before,#stage.wait *::after{animation-play-state:paused!important}
 
 [data-at],[data-until]{opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
 [data-at].on,[data-until].on{opacity:1;visibility:visible}
@@ -26,7 +26,7 @@ body.clean{cursor:none}
 /* svg character motion */
 .anim{transform-box:fill-box;transform-origin:50% 100%}
 .anim.idle{animation:breathe 3.2s ease-in-out infinite}
-.anim.talk{animation:talk .52s ease-in-out infinite}
+.anim.talking{animation:talk .42s ease-in-out infinite}
 .anim.laugh{animation:talk .26s ease-in-out infinite}
 .anim.shake{animation:shake .3s linear infinite}
 .blink{transform-box:fill-box;transform-origin:center;animation:blink 4.2s infinite}
@@ -240,7 +240,7 @@ function ch(k,x,y,o={}){
   const inner=`${h.back}<rect x="-20" y="-258" width="40" height="32" fill="${c.skin}"/><path d="M -92 0 V -168 Q -92 -236 0 -236 Q 92 -236 92 -168 V 0 Z" fill="${c.body}"/><path d="M 34 0 V -231 Q 92 -222 92 -168 V 0 Z" fill="#000" opacity=".1"/>${collar}<circle cx="-74" cy="-304" r="15" fill="${c.skin}"/><circle cx="74" cy="-304" r="15" fill="${c.skin}"/><circle cx="0" cy="-310" r="74" fill="${c.skin}"/>${h.front}${fc}${gl}${arms(o.pose||'down',c,d)}`;
   const w=c.name.length*18+48;
   const lbl=o.label===false?'':`<g transform="translate(0,-482)"><rect x="${-w/2}" y="-25" width="${w}" height="50" rx="25" fill="${c.body}" stroke="#16111d" stroke-width="4"/><text y="11" text-anchor="middle" font-size="30" font-weight="900" fill="#1a1420" font-family="Nunito,system-ui,sans-serif">${c.name}</text></g>`;
-  const g=`<g transform="translate(${x},${y}) scale(${s})"${o.op?` opacity="${o.op}"`:''}><ellipse cx="0" cy="4" rx="112" ry="16" fill="#000" opacity=".28"/><g class="anim ${o.a||'idle'}">${inner}</g>${lbl}</g>`;
+  const g=`<g transform="translate(${x},${y}) scale(${s})"${o.op?` opacity="${o.op}"`:''}><ellipse cx="0" cy="4" rx="112" ry="16" fill="#000" opacity=".28"/><g class="anim ${o.a&&o.a!=='talk'?o.a:'idle'}"${o.a==='talk'?` data-talk="${o.talkAt||'all'}"`:''}>${inner}</g>${lbl}</g>`;
   return (o.at!=null||o.enter)?`<g${at(o)} class="${o.enter?'enter '+o.enter:''}">${g}</g>`:g;
 }
 
@@ -298,10 +298,10 @@ const SC=[
   svg:()=>room({sofa:1})+ch('hub',360,780,{mood:'happy',look:1})+ch('cw1',620,780,{mood:'happy',look:1})+ch('cw2',1340,780,{mood:'happy',look:-1})+ch('op',1620,780,{mood:'neutral',look:-1})+dim(3)+spot(960,3)+ch('derek',960,780,{mood:'smirk',a:'talk'}),
   html:()=>fx(1100,240,'💬',{cls:'bob',size:84,at:8})+fx(820,200,'💬',{cls:'bob',size:70,at:9})+fx(1140,420,'💬',{cls:'bob',size:64,at:10})+tag('🌙 All night long',{at:6})},
  {text:'He looked around our living room and said, {derek|"Cute. Very… budget."}',
-  svg:()=>room({sofa:1})+ch('derek',700,780,{pose:'wave',mood:'smirk',look:1,a:'talk'})+ch('op',1280,780,{mood:'neutral',moodTo:'shocked',moodAt:9,look:-1}),
+  svg:()=>room({sofa:1})+ch('derek',700,780,{pose:'wave',mood:'smirk',look:1,a:'talk',talkAt:'8,10'})+ch('op',1280,780,{mood:'neutral',moodTo:'shocked',moodAt:9,look:-1}),
   html:()=>bub(740,270,'Cute. Very… budget.','derek',{at:8})+flag(520,230,10)+fx(1430,330,'😳',{cls:'bob',size:70,at:10})},
  {text:'When I brought out food, he said, {derek|"Don\'t worry, we\'ll order backup."}',
-  svg:()=>room({pendant:1,noLamp:1})+ch('derek',400,800,{s:.92,mood:'smirk',a:'talk',look:1})+ch('cw1',640,800,{s:.92,mood:'happy'})+ch('cw2',880,800,{s:.92,mood:'happy'})+ch('hub',1120,800,{s:.92,mood:'happy',look:1})+table()+ch('op',1560,780,{pose:'plate',mood:'happy',moodTo:'sad',moodAt:11,look:-1,enter:'d1',at:0}),
+  svg:()=>room({pendant:1,noLamp:1})+ch('derek',400,800,{s:.92,mood:'smirk',a:'talk',talkAt:'7,11',look:1})+ch('cw1',640,800,{s:.92,mood:'happy'})+ch('cw2',880,800,{s:.92,mood:'happy'})+ch('hub',1120,800,{s:.92,mood:'happy',look:1})+table()+ch('op',1560,780,{pose:'plate',mood:'happy',moodTo:'sad',moodAt:11,look:-1,enter:'d1',at:0}),
   html:()=>bub(360,300,'Don\'t worry, we\'ll order backup.','derek',{at:7})+flag(250,220,11)},
  {text:'Everyone laughed. Including my husband.',
   svg:()=>room({pendant:1,noLamp:1})+ch('derek',400,800,{s:.92,mood:'laugh',a:'laugh'})+ch('cw1',640,800,{s:.92,mood:'laugh',a:'laugh'})+ch('cw2',880,800,{s:.92,mood:'laugh',a:'laugh'})+ch('hub',1120,800,{s:.92,mood:'neutral',moodTo:'laugh',moodAt:2,a:'laugh'})+`<circle cx="1120" cy="515" r="125" fill="none" stroke="#FF5A5A" stroke-width="8" stroke-dasharray="20 16"${at({at:2})}/>`+table()+ch('op',1560,780,{pose:'plate',mood:'sad',look:-1}),
@@ -310,7 +310,7 @@ const SC=[
   svg:()=>room({night:1,sofa:1})+ch('op',760,780,{mood:'sad',moodTo:'cry',moodAt:6,look:1,a:'talk'})+ch('hub',1160,780,{mood:'neutral',look:-1}),
   html:()=>tag('🌙 After they left',{at:0})+bub(700,280,'That really hurt me.','op',{r:1,at:4})+fx(1560,560,'🍽️',{size:70})},
  {text:'He said, {hub|"That\'s just Derek. You\'re being sensitive. I can\'t make things weird at work."}',
-  svg:()=>room({night:1,sofa:1})+ch('op',720,780,{mood:'sad',moodTo:'cry',moodAt:7,look:1})+ch('hub',1180,780,{pose:'shrug',mood:'neutral',look:-1,a:'talk'}),
+  svg:()=>room({night:1,sofa:1})+ch('op',720,780,{mood:'sad',moodTo:'cry',moodAt:7,look:1})+ch('hub',1180,780,{pose:'shrug',mood:'neutral',look:-1,a:'talk',talkAt:'2,14'}),
   html:()=>bub(1140,270,'That\'s just Derek.','hub',{r:1,at:2,until:5})+bub(1140,270,'You\'re being sensitive.','hub',{r:1,at:5,until:8})+bub(1140,270,'I can\'t make things weird at work.','hub',{r:1,at:8})+flag(1380,190,7)},
  {text:'So I told him: if {derek|Derek} is coming, I\'m not hosting. He can book a restaurant.',
   svg:()=>room({night:1,sofa:1})+ch('op',720,780,{pose:'crossed',mood:'firm',look:1,a:'talk'})+ch('hub',1180,780,{mood:'shocked',look:-1}),
@@ -338,12 +338,21 @@ try{const s=localStorage.getItem('aita-speed');if(BASE[s])speed=s;}catch(e){}
 const NAR=window.NARRATION||{},RATE={slow:.85,normal:1,fast:1.2},AUD={};
 let voiceOn=true,cur=null,aStarted=false,ended=false;
 try{if(localStorage.getItem('aita-voice')==='off')voiceOn=false;}catch(e){}
-for(const [k,v] of Object.entries(NAR)){const a=new Audio(v.src);a.preload='auto';AUD[k]=a;}
+/* download every clip up front so a scene's voice starts the instant the scene does */
+const AP={};let loaded=0,waiting=false,waitT=0;
+for(const [k,v] of Object.entries(NAR)){const a=new Audio();a.preload='auto';AUD[k]=a;
+  AP[k]=fetch(v.src).then(r=>{if(!r.ok)throw 0;return r.blob();}).then(b=>{a.src=URL.createObjectURL(b);}).catch(()=>{a.src=v.src;})
+    .then(()=>new Promise(res=>{if(a.readyState>=3)return res();a.addEventListener('canplaythrough',res,{once:true});a.addEventListener('error',res,{once:true});a.load();}))
+    .finally(()=>{loaded++;ui();});}
+function setWait(w){waiting=w;waitT=0;stage.classList.toggle('wait',w);}
 const sid=()=>'s'+String(i).padStart(2,'0');
-function stopAudio(){if(cur)cur.pause();cur=null;}
-function startAudio(from=0){stopAudio();aStarted=true;ended=false;const a=voiceOn&&AUD[sid()];if(!a)return;
-  cur=a;a.currentTime=from;a.playbackRate=RATE[speed];a.preservesPitch=true;a.onended=()=>{if(cur===a)ended=true;};
-  a.play().catch(()=>{if(cur===a)cur=null;});}
+function stopAudio(){if(cur){cur.pause();cur.onplaying=null;}cur=null;setWait(false);}
+function startAudio(from=0){stopAudio();aStarted=true;ended=false;const k=sid(),a=voiceOn&&AUD[k];if(!a)return;
+  cur=a;setWait(true); /* hold captions + animation until the voice is actually playing */
+  a.onended=()=>{if(cur===a)ended=true;};
+  a.onplaying=()=>{if(cur===a&&waiting)setWait(false);};
+  AP[k].then(()=>{if(cur!==a)return;a.currentTime=from;a.playbackRate=RATE[speed];a.preservesPitch=true;
+    if(playing)a.play().catch(()=>{if(cur===a){cur=null;setWait(false);}});});}
 function setVoice(on){voiceOn=on;try{localStorage.setItem('aita-voice',on?'on':'off');}catch(e){}
   if(!on){stopAudio();acc=0;}else if(playing){const n=NAR[sid()];if(n&&revealed<W.length)startAudio(revealed?n.t[revealed-1]:0);}
   ui();}
@@ -369,25 +378,32 @@ function delay(k){const b=BASE[speed];if(k===0)return 350;const p=W[k-1].textCon
 function go(n,auto=true){i=Math.max(0,Math.min(N-1,n));render();if(auto){playing=true;frozen=false;startAudio();}setFrozen();ui();}
 function setFrozen(){stage.classList.toggle('frozen',frozen);}
 function toggle(){if(!playing&&!frozen){playing=true;}else{playing=!playing;frozen=!playing;}
-  if(playing){if(!aStarted)startAudio();else if(cur&&!ended)cur.play().catch(()=>{});}else if(cur)cur.pause();
+  if(playing){if(!aStarted)startAudio();else if(cur&&!ended){if(waiting)waitT=0;cur.play().catch(()=>{});}}else if(cur)cur.pause();
   setFrozen();ui();}
 function setSpeed(s){speed=s;if(cur)cur.playbackRate=RATE[s];try{localStorage.setItem('aita-speed',s);}catch(e){}ui();}
 
 let last=performance.now();
 function tick(now){const dt=Math.min(100,now-last);last=now;
-  if(playing){const sc=SC[i],n=cur&&NAR[sid()];
+  if(playing&&waiting){waitT+=dt;if(waitT>4000)stopAudio();} /* voice never started: fall back to timed captions */
+  else if(playing){const sc=SC[i],n=cur&&NAR[sid()];
     if(n){const t=cur.currentTime;while(revealed<W.length&&(ended||n.t[revealed]<=t)){W[revealed].classList.add('on');revealed++;applyAt(revealed);}
       if(ended&&!sc.end){hold+=dt;if(hold>=2000)go(i+1);}}
     else if(revealed<W.length){acc+=dt;while(revealed<W.length&&acc>=delay(revealed)){acc-=delay(revealed);W[revealed].classList.add('on');revealed++;applyAt(revealed);}}
     else if(!sc.end){hold+=dt;if(hold>=(sc.hold||2000))go(i+1);}
     prog();}
+  talk();
   requestAnimationFrame(tick);}
+/* characters only bounce while their line is actually being spoken */
+function talk(){const speaking=playing&&!waiting&&(cur?!cur.paused&&!ended:revealed>0&&revealed<W.length);
+  stage.querySelectorAll('[data-talk]').forEach(el=>{const r=el.dataset.talk;let on=speaking;
+    if(r!=='all'){const [a,b]=r.split(',').map(Number);on=on&&revealed>a&&revealed<=b+1;}
+    el.classList.toggle('talking',on);});}
 function prog(){const f=W.length?revealed/W.length:(SC[i].end?1:0);$('prog').style.width=((i+f)/(N-1)*100).toFixed(1)+'%';}
 function ui(){
   $('cnt').textContent=(i+1)+' / '+N;
   $('iPlay').innerHTML=playing?'<path d="M3 2h4v12H3zM9 2h4v12H9z"/>':'<path d="M4 2l10 6-10 6z"/>';
   document.querySelectorAll('#seg button').forEach(b=>b.classList.toggle('sel',b.dataset.sp===speed));
-  $('hint').textContent=playing?'':(frozen?'Paused · press Space to resume':'Click the page once, then press Space to start');
+  const nk=Object.keys(NAR).length;$('hint').textContent=playing?'':(frozen?'Paused · press Space to resume':(loaded<nk?`Loading voice ${loaded}/${nk}… `:'')+'Click the page once, then press Space to start');
   $('hint').hidden=playing;$('bVoice').textContent=voiceOn?'🔊 Voice on':'🔇 Voice off';$('bVoice').classList.toggle('sel',voiceOn);prog();
 }
 
