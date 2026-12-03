@@ -1,0 +1,79 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "scenes": [
+    {
+      "id": "s00",
+      "caption": "",
+      "say": "Am I the asshole for cancelling my wedding and cutting off my sister?"
+    },
+    {
+      "id": "s01",
+      "caption": "I (29F) have a younger sister, Emily (26F).",
+      "replace": {
+        "(29F)": "twenty-nine,",
+        "(26F).": "twenty-six."
+      }
+    },
+    {
+      "id": "s02",
+      "caption": "Growing up, she was the favorite."
+    },
+    {
+      "id": "s03",
+      "caption": "If she broke something, it was an accident."
+    },
+    {
+      "id": "s04",
+      "caption": "If I was upset, I was \"dramatic.\""
+    },
+    {
+      "id": "s05",
+      "caption": "Over the years, three of my exes ended things with me and later dated her."
+    },
+    {
+      "id": "s06",
+      "caption": "My parents always said, \"You can't control who people fall for.\""
+    },
+    {
+      "id": "s07",
+      "caption": "I got engaged last year to Mark (31M).",
+      "replace": {
+        "(31M).": "thirty-one."
+      }
+    },
+    {
+      "id": "s08",
+      "caption": "Three months before the wedding, I found messages between Mark and Emily."
+    },
+    {
+      "id": "s09",
+      "caption": "They'd been seeing each other. For months."
+    },
+    {
+      "id": "s10",
+      "caption": "I cancelled the wedding. I told Emily I'm done with her."
+    },
+    {
+      "id": "s11",
+      "caption": "Here's the part I can't get over: my parents are furious at me."
+    },
+    {
+      "id": "s12",
+      "caption": "They said I'm \"tearing the family apart over a mistake\" and that Emily is \"heartbroken.\""
+    },
+    {
+      "id": "s13",
+      "caption": "They want me to \"be the bigger person\" and come to Christmas."
+    },
+    {
+      "id": "s14",
+      "caption": "Emily posted a crying selfie that says \"family is everything.\""
+    },
+    {
+      "id": "s15",
+      "caption": "",
+      "say": "So... am I the asshole for not going to Christmas? Comment your verdict below."
+    }
+  ]
+}

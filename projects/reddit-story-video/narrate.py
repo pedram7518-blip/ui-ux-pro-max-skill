@@ -8,14 +8,16 @@ Setup (once):
     uv pip install --extra-index-url https://download.pytorch.org/whl/cpu torch kokoro soundfile
     # plus espeak-ng (apt install espeak-ng / brew install espeak-ng) and ffmpeg
 Run:
-    python narrate.py            # all scenes
-    python narrate.py s06 s10    # only some scenes (others kept from narration.js)
+    python narrate.py                          # all scenes of this folder
+    python narrate.py s06 s10                  # only some scenes (others kept from narration.js)
+    python narrate.py ../reddit-story-sister-christmas   # another story folder (+ optional scene ids)
 """
 import json, os, re, subprocess, sys
 import numpy as np, soundfile as sf
 from kokoro import KPipeline
 
-HERE = os.path.dirname(os.path.abspath(__file__))
+ARGS = sys.argv[1:]
+HERE = os.path.abspath(ARGS.pop(0)) if ARGS and os.path.isdir(ARGS[0]) else os.path.dirname(os.path.abspath(__file__))
 SR = 24000
 norm = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
 
@@ -41,7 +43,7 @@ def word_times(words, spoken, chunks):
 
 def main():
     story = json.load(open(os.path.join(HERE, "story.json"), encoding="utf-8"))
-    only = set(sys.argv[1:])
+    only = set(ARGS)
     out_js = os.path.join(HERE, "narration.js")
     data = {}
     if only and os.path.exists(out_js):

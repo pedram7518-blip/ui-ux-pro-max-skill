@@ -1,0 +1,79 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "scenes": [
+    {
+      "id": "s00",
+      "caption": "",
+      "say": "Am I the asshole for saying no to my future mother-in-law's wedding photo list?"
+    },
+    {
+      "id": "s01",
+      "caption": "I (28F) am marrying my fiancé (30M) in June.",
+      "replace": {
+        "(28F)": "twenty-eight,",
+        "(30M)": "thirty,"
+      }
+    },
+    {
+      "id": "s02",
+      "caption": "His mom, Linda, has been sweet to me — mostly."
+    },
+    {
+      "id": "s03",
+      "caption": "Last week she sent me a \"small request.\""
+    },
+    {
+      "id": "s04",
+      "caption": "It was a list of 24 photos from HER wedding in 1991 that she wants us to recreate.",
+      "replace": {
+        "24": "twenty-four",
+        "1991": "nineteen ninety-one",
+        "HER": "her"
+      }
+    },
+    {
+      "id": "s05",
+      "caption": "Same poses. Same locations, when possible."
+    },
+    {
+      "id": "s06",
+      "caption": "One of them requires us to rent a white horse."
+    },
+    {
+      "id": "s07",
+      "caption": "She labeled it \"Non-negotiables.\""
+    },
+    {
+      "id": "s08",
+      "caption": "I told her, kindly, that we'd love to do ONE photo as a tribute to her and her husband. One.",
+      "replace": {
+        "ONE": "one"
+      }
+    },
+    {
+      "id": "s09",
+      "caption": "She cried. Then she texted my fiancé that I'm \"erasing his family history.\""
+    },
+    {
+      "id": "s10",
+      "caption": "Now his aunt is texting me too."
+    },
+    {
+      "id": "s11",
+      "caption": "My fiancé says, \"It's just photos, why not do a few?\""
+    },
+    {
+      "id": "s12",
+      "caption": "But it's not a few. It's 24. And a horse.",
+      "replace": {
+        "24.": "twenty-four."
+      }
+    },
+    {
+      "id": "s13",
+      "caption": "",
+      "say": "So... am I the asshole for offering one? Comment your verdict below."
+    }
+  ]
+}

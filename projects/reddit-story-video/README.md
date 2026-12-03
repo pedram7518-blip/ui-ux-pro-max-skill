@@ -38,3 +38,9 @@ or per scene). Use `"replace"` to say a caption word differently (e.g. `(34M)` -
 Edit the `SC` scene list in `index.html` (caption text + characters + effects) and the matching
 entries in `story.json` (ids `s00`, `s01`, ... in the same order; `s00` = title, last = ending card),
 then run `narrate.py`.
+
+## Other stories built on this player
+- [`../reddit-story-wedding-photos`](../reddit-story-wedding-photos): future MIL's 24-photo list (and a horse)
+- [`../reddit-story-sister-christmas`](../reddit-story-sister-christmas): sister, fiancé and Christmas
+
+`narrate.py` takes a story folder as its first argument: `python narrate.py ../reddit-story-sister-christmas`.
