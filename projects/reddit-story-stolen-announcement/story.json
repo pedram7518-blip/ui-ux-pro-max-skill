@@ -1,0 +1,66 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "scenes": [
+    {
+      "id": "s00",
+      "caption": "",
+      "say": "Am I the asshole for uninviting my sister-in-law from New Year's?"
+    },
+    {
+      "id": "s01",
+      "caption": "My boyfriend (29M) and I (28F) planned for months to announce our engagement at his family's Christmas Eve dinner.",
+      "replace": {
+        "(29M)": "twenty-nine,",
+        "(28F)": "twenty-eight,"
+      }
+    },
+    {
+      "id": "s02",
+      "caption": "Only his sister (31F) knew because she helped me pick the ring.",
+      "replace": {
+        "(31F)": "thirty-one,"
+      }
+    },
+    {
+      "id": "s03",
+      "caption": "Christmas Eve, right before dessert, she stood up, clinked her glass, and announced that SHE was pregnant.",
+      "replace": {
+        "SHE": "she"
+      }
+    },
+    {
+      "id": "s04",
+      "caption": "Congratulations, of course."
+    },
+    {
+      "id": "s05",
+      "caption": "But later I found out she'd known for two months and had planned to tell everyone at New Year's."
+    },
+    {
+      "id": "s06",
+      "caption": "She moved it up after I told her our plan."
+    },
+    {
+      "id": "s07",
+      "caption": "When I asked her why, she said, \"There's room for two announcements, relax.\""
+    },
+    {
+      "id": "s08",
+      "caption": "We're hosting New Year's."
+    },
+    {
+      "id": "s09",
+      "caption": "I told her she's not invited."
+    },
+    {
+      "id": "s10",
+      "caption": "My boyfriend's parents say I'm \"punishing a pregnant woman.\""
+    },
+    {
+      "id": "s11",
+      "caption": "",
+      "say": "So... am I the asshole? Comment your verdict below."
+    }
+  ]
+}

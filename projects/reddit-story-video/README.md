@@ -42,5 +42,14 @@ then run `narrate.py`.
 ## Other stories built on this player
 - [`../reddit-story-wedding-photos`](../reddit-story-wedding-photos): future MIL's 24-photo list (and a horse)
 - [`../reddit-story-sister-christmas`](../reddit-story-sister-christmas): sister, fiancé and Christmas
+- [`../reddit-story-rice-dish`](../reddit-story-rice-dish): MIL throws out grandma's rice dish
+- [`../reddit-story-joke-gift`](../reddit-story-joke-gift): the "joke" weight-loss gift
+- [`../reddit-story-stolen-announcement`](../reddit-story-stolen-announcement): sister-in-law steals the engagement moment
+- [`../reddit-story-cabin-money`](../reddit-story-cabin-money): in-laws expect her to pay for the $4,800 cabin
+- [`../reddit-story-grandmas-chair`](../reddit-story-grandmas-chair): grief and Grandma's armchair
+- [`../reddit-story-he-chose-me`](../reddit-story-he-chose-me): UPDATE, the husband finally stands up
+
+Stories with a `TALKING_POINT.md` also show that note inside the control panel (hidden with H).
+Scene cues in these newer pages can name a word instead of counting: `at:'@trash'`, `at:'@you#2'` (2nd "you").
 
 `narrate.py` takes a story folder as its first argument: `python narrate.py ../reddit-story-sister-christmas`.

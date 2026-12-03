@@ -1,0 +1,52 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "scenes": [
+    {
+      "id": "s00",
+      "caption": "",
+      "say": "Am I the asshole for telling my family the truth about Grandma's chair?"
+    },
+    {
+      "id": "s01",
+      "caption": "My grandma passed in March."
+    },
+    {
+      "id": "s02",
+      "caption": "Every Christmas, she sat in the same armchair by the fireplace."
+    },
+    {
+      "id": "s03",
+      "caption": "This year, my aunt sat in it and said, \"Well, someone has to.\""
+    },
+    {
+      "id": "s04",
+      "caption": "I asked her nicely to sit somewhere else just for this first Christmas."
+    },
+    {
+      "id": "s05",
+      "caption": "She laughed and said, \"It's a chair. She's not coming back to sit in it.\""
+    },
+    {
+      "id": "s06",
+      "caption": "I said, loud enough for everyone, \"You didn't visit her once in the hospital. You don't get her chair.\""
+    },
+    {
+      "id": "s07",
+      "caption": "The room went silent."
+    },
+    {
+      "id": "s08",
+      "caption": "My mom pulled me into the kitchen and told me I should apologize because \"it's Christmas.\""
+    },
+    {
+      "id": "s09",
+      "caption": "My aunt left early."
+    },
+    {
+      "id": "s10",
+      "caption": "",
+      "say": "So... am I the asshole? Comment your verdict below."
+    }
+  ]
+}

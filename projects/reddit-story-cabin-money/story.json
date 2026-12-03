@@ -1,0 +1,65 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "scenes": [
+    {
+      "id": "s00",
+      "caption": "",
+      "say": "Am I the asshole for refusing to pay for my in-laws' Christmas trip?"
+    },
+    {
+      "id": "s01",
+      "caption": "I (35F) got a promotion this year.",
+      "replace": {
+        "(35F)": "thirty-five,"
+      }
+    },
+    {
+      "id": "s02",
+      "caption": "My husband's family found out."
+    },
+    {
+      "id": "s03",
+      "caption": "Two weeks ago my FIL announced a family Christmas trip to the mountains.",
+      "replace": {
+        "FIL": "father-in-law"
+      }
+    },
+    {
+      "id": "s04",
+      "caption": "He said, in front of everyone, \"And since she's the big earner now, she'll cover the cabin.\""
+    },
+    {
+      "id": "s05",
+      "caption": "The cabin is $4,800.",
+      "replace": {
+        "$4,800.": "forty-eight hundred dollars."
+      }
+    },
+    {
+      "id": "s06",
+      "caption": "Nobody asked me."
+    },
+    {
+      "id": "s07",
+      "caption": "My husband said, \"They didn't mean it like that.\""
+    },
+    {
+      "id": "s08",
+      "caption": "Then his mom texted asking what card I'd be using for the deposit."
+    },
+    {
+      "id": "s09",
+      "caption": "I said no. I'll pay for my husband and me. That's it."
+    },
+    {
+      "id": "s10",
+      "caption": "Now I'm \"selfish,\" \"money-obsessed,\" and \"forgetting where I came from.\""
+    },
+    {
+      "id": "s11",
+      "caption": "",
+      "say": "So... am I the asshole? Comment your verdict below."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "scenes": [
+    {
+      "id": "s00",
+      "caption": "",
+      "say": "Update. My husband found out what his mom said to me."
+    },
+    {
+      "id": "s01",
+      "caption": "For three years, my MIL has told me privately that I'm \"not real family.\"",
+      "replace": {
+        "MIL": "mother-in-law"
+      }
+    },
+    {
+      "id": "s02",
+      "caption": "She never says it in front of my husband (32M).",
+      "replace": {
+        "(32M).": "thirty-two."
+      }
+    },
+    {
+      "id": "s03",
+      "caption": "I never told him because I didn't want to cause a fight."
+    },
+    {
+      "id": "s04",
+      "caption": "Two weeks ago, she said it again at Thanksgiving, in the kitchen."
+    },
+    {
+      "id": "s05",
+      "caption": "She didn't know my husband was standing in the hallway."
+    },
+    {
+      "id": "s06",
+      "caption": "He walked in, took my hand, and said, \"Then I guess I'm not real family either.\""
+    },
+    {
+      "id": "s07",
+      "caption": "We left."
+    },
+    {
+      "id": "s08",
+      "caption": "UPDATE: This year, we're hosting Christmas at our house.",
+      "replace": {
+        "UPDATE:": "Update:"
+      }
+    },
+    {
+      "id": "s09",
+      "caption": "He invited his dad, his brother, his grandparents, everyone… except her."
+    },
+    {
+      "id": "s10",
+      "caption": "His dad said, \"Took you long enough.\""
+    },
+    {
+      "id": "s11",
+      "caption": "His mom has sent 40 texts. He hasn't answered one."
+    },
+    {
+      "id": "s12",
+      "caption": "I'm not even asking AITA.",
+      "replace": {
+        "AITA.": "Am I the asshole."
+      }
+    },
+    {
+      "id": "s13",
+      "caption": "I just needed somewhere to say: he chose me."
+    },
+    {
+      "id": "s14",
+      "caption": "",
+      "say": "Would you have done the same? Tell me in the comments."
+    }
+  ]
+}

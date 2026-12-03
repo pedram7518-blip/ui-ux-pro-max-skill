@@ -1,0 +1,66 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "scenes": [
+    {
+      "id": "s00",
+      "caption": "",
+      "say": "Am I the asshole for leaving Christmas dinner after my mother-in-law threw out my food?"
+    },
+    {
+      "id": "s01",
+      "caption": "I (30F) moved here from overseas six years ago.",
+      "replace": {
+        "(30F)": "thirty,"
+      }
+    },
+    {
+      "id": "s02",
+      "caption": "This was my third Christmas with my husband's (33M) family.",
+      "replace": {
+        "(33M)": "thirty-three,"
+      }
+    },
+    {
+      "id": "s03",
+      "caption": "His mom asked everyone to bring a dish, so I made my grandmother's rice dish."
+    },
+    {
+      "id": "s04",
+      "caption": "It took me five hours, and it's what my family makes for every celebration."
+    },
+    {
+      "id": "s05",
+      "caption": "When I arrived, she put it on the counter \"for later.\""
+    },
+    {
+      "id": "s06",
+      "caption": "It never came out."
+    },
+    {
+      "id": "s07",
+      "caption": "At the end of the night, I found it in the trash, still full."
+    },
+    {
+      "id": "s08",
+      "caption": "She said, \"Oh, nobody was going to eat that. People here like normal food.\""
+    },
+    {
+      "id": "s09",
+      "caption": "I picked up my coat and left."
+    },
+    {
+      "id": "s10",
+      "caption": "My husband followed me, but now his family says I \"ruined Christmas over rice.\""
+    },
+    {
+      "id": "s11",
+      "caption": "It wasn't about rice."
+    },
+    {
+      "id": "s12",
+      "caption": "",
+      "say": "So... am I the asshole? Comment your verdict below."
+    }
+  ]
+}
