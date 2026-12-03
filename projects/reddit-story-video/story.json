@@ -1,0 +1,22 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "scenes": [
+    {"id": "s00", "caption": "", "say": "Am I the asshole for refusing to host my husband's work Thanksgiving because of one coworker?"},
+    {"id": "s01", "caption": "My husband (34M) and I (32F) have been married four years.", "replace": {"(34M)": "thirty-four,", "(32F)": "thirty-two,"}},
+    {"id": "s02", "caption": "Last month his boss picked him to host the team's Thanksgiving dinner — at our house."},
+    {"id": "s03", "caption": "I said yes, and I was actually excited."},
+    {"id": "s04", "caption": "Two weeks ago, a few of his coworkers came over to \"plan.\""},
+    {"id": "s05", "caption": "One of them, Derek, spent the whole night making little comments."},
+    {"id": "s06", "caption": "He looked around our living room and said, \"Cute. Very… budget.\""},
+    {"id": "s07", "caption": "When I brought out food, he said, \"Don't worry, we'll order backup.\""},
+    {"id": "s08", "caption": "Everyone laughed. Including my husband."},
+    {"id": "s09", "caption": "After they left, I told him it hurt."},
+    {"id": "s10", "caption": "He said, \"That's just Derek. You're being sensitive. I can't make things weird at work.\""},
+    {"id": "s11", "caption": "So I told him: if Derek is coming, I'm not hosting. He can book a restaurant."},
+    {"id": "s12", "caption": "Now he's furious. He says I'm embarrassing him in front of his boss and that it's \"one night.\""},
+    {"id": "s13", "caption": "His mom called me selfish."},
+    {"id": "s14", "caption": "I'm not asking Derek to apologize. I just wanted my husband to say something."},
+    {"id": "s15", "caption": "", "say": "So... am I the asshole? Comment your verdict below."}
+  ]
+}
